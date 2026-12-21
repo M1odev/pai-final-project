@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+/.course-starter/
+/ICE East Africa (Kenya)/
+/ICE India/
+/ICE-CAN/
+/ICE-USA/
+/ice-nig/
+/results/
+.env
+.env.*
+.venv/
+__pycache__/
