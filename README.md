@@ -1,6 +1,6 @@
 # Do AI writing detectors score student essays differently across countries?
 
-An interactive research project built for Stanford’s *Probability for AI* course. I compared two AI writing detectors on 94 human-written exam scripts from Kenya, Nigeria, India, Canada, and the United States.
+An interactive research project built for Stanford’s _Probability for AI_ course. I compared two AI writing detectors on 94 human-written exam scripts from Kenya, Nigeria, India, Canada, and the United States.
 
 ![Project thumbnail asking how AI detector scores vary across countries](pai-final-thumbnail.png)
 
@@ -27,12 +27,10 @@ npm run dev
 
 Open the local URL Vite prints. The app uses bundled numeric scores and needs no model downloads, API key, or external service. Run `npm run check` for the course’s app checks.
 
-| Path | Contents |
-| --- | --- |
-| `app/` | React app and derived detector scores |
-| `tools/run_detectors.py` | Local inference script for researchers with licensed exam extracts and model weights |
-| [`SOURCES.md`](SOURCES.md) | Corpus credits, access information, and model references |
+| Path                       | Contents                                                                             |
+| -------------------------- | ------------------------------------------------------------------------------------ |
+| `app/`                     | React app and derived detector scores                                                |
+| `tools/run_detectors.py`   | Local inference script for researchers with licensed exam extracts and model weights |
+| [`SOURCES.md`](SOURCES.md) | Corpus credits, access information, and model references                             |
 
 The portfolio version includes numeric scores without essay text, corpus identifiers, or model weights. The source essays are available for licensed academic use through the [International Corpus of English](https://www.ice-corpora.uzh.ch/en/access.html).
-
-I chose the research question, hypothesis, datasets, and probability model. I used ChatGPT to help prepare the data, run the detectors, analyze the results, and build and edit the app.
